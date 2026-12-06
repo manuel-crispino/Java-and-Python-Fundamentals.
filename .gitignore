@@ -1,0 +1,11 @@
+# Cartelle di build e file compilati Java
+out/
+*.class
+*.jar
+
+# File di sistema macOS
+.DS_Store
+
+# Cartelle eventuali di editor/IDE
+.idea/
+.vscode/
