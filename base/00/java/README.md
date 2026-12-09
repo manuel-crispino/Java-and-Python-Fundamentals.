@@ -1,6 +1,4 @@
-# Ex00: `ft_count_placeholders` — String Traversal and `%` Handling
-
-## 📋 Description & Objective
+# Ex00: `ft_count_placeholders` — String Traversal and `%` Handling ## 📋 Description & Objective
 In this exercise, you implement a basic format string parser (similar to `printf`) aimed at counting how many valid placeholders are present inside a `fmt` string.
 
 ### What You Will Learn
@@ -33,14 +31,14 @@ In this exercise, you implement a basic format string parser (similar to `printf
 ### 1. Build (Compilation)
 Compile the source file and output the generated `.class` files into the `out/` directory:
 ```bash
-javac -d out Ex00.java
+javac -d out Main.java
 ```
 *(If using separate files with a package, e.g., `Main.java` and `utils/Mylib.java`, compile with: `javac -d out Main.java utils/Mylib.java`)*
 
 ### 2. Test & Execution
 Run the program with assertions enabled to validate all test cases:
 ```bash
-java -ea -cp out Ex00
+java -ea -cp out Main 
 ```
 
 ### 🔍 Flag Explanations
