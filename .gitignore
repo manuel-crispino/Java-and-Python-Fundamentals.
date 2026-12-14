@@ -3,6 +3,8 @@ out/
 *.class
 *.jar
 *.swp
+__pychache__
+*.pyc
 
 # File di sistema macOS
 .DS_Store
